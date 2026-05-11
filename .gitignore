@@ -1,0 +1,13 @@
+# 忽略权重文件
+*.pth
+*.pt
+
+# 忽略数据集文件夹（假设你的图片在 dataset 文件夹里）
+dataset/
+stanford_dogs/
+Images/
+
+# 忽略 Python 缓存和运行日志
+__pycache__/
+runs/
+*.log
